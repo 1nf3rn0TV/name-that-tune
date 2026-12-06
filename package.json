@@ -45,7 +45,7 @@
     "globals": "^17.11.0",
     "i18next": "^26.4.0",
     "postcss": "^8.5.26",
-    "postcss-modules": "^9.0.1",
+    "postcss-modules": "^9.1.4",
     "react-i18next": "^17.0.6",
     "sass-embedded": "^1.103.1",
     "typescript": "^6.0.3"
